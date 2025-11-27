@@ -1,0 +1,424 @@
+@font-face {
+    font-family: 'TT Firs Neue';
+    src: url('./fonts/TTFirsNeue-Medium.ttf');
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: 'TT Firs Neue';
+    src: url('./fonts/TTFirsNeue-DemiBold.ttf');
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: 'TT Firs Neue';
+    src: url('./fonts/TTFirsNeue-Bold.ttf');
+    font-weight: 700;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* test prev */
+.test-main {
+    padding: 100px 0;
+}
+
+.section-donations {
+    padding: 48px 24px;
+    background: #FFEEC1;
+    font-family: 'TT Firs Neue';
+    font-weight: 500;
+    color: #2B2C2D;
+
+}
+
+.donations-container {
+    max-width: 1288px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    gap: 90px;
+}
+
+.donations__info {
+    max-width: 515px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.donations__title {
+    font-weight: 700;
+    font-size: 32px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: #F3A45B;
+}
+
+.donations__text {
+    font-size: 20px;
+}
+
+.donations__form {
+    display: flex;
+    flex-direction: column;
+    gap: 59px;
+    max-width: 683px;
+}
+
+.donations__form__top {
+    padding-top: 82px;
+
+}
+
+.donations-form__radio-btns {
+    display: flex;
+    gap: 20px;
+}
+
+.donations-radio {
+    position: relative;
+    display: flex;
+}
+
+.donations-radio__input {
+    position: absolute;
+    z-index: -100;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.donations-radio__count {
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 18px;
+    padding: 12px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 56px;
+    width: 100%;
+    text-wrap: nowrap;
+    background-color: #FFFFFF;
+    border: 4px solid #ffffff;
+    transition: background-color .3s ease, color .3s ease, border .3s ease;
+}
+
+.donations-radio__count:hover {
+    border: 4px solid #F3A45B;
+    background: #FFEEC1;
+
+
+}
+
+.donations-radio__input:checked+.donations-radio__count {
+    background-color: #F3A45B;
+    border: 4px solid #F3A45B;
+    color: #FFFFFF;
+}
+
+.donations-input-num {
+    border: 4px solid #ffffff;
+    font-family: 'TT Firs Neue';
+    font-weight: 600;
+    height: 56px;
+    font-size: 18px;
+    padding: 8px 12px;
+    color: #2B2C2D;
+    max-width: 141px;
+    transition: background-color .3s ease, color .3s ease, border .3s ease;
+
+}
+
+.donations-input-num::-webkit-outer-spin-button,
+.donations-input-num::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.donations-input-num:focus {
+    outline: none;
+}
+
+.donations-input-num::placeholder {
+    color: #A4A6A9;
+}
+
+.donations-input-num:hover {
+    border: 4px solid #F3A45B;
+    background: #FFEEC1;
+
+
+
+}
+
+.donations-input-num__wrapper.is-filled .donations-input-num {
+    border: 4px solid #F3A45B;
+    background-color: #F3A45B;
+    padding-right: 22px;
+    color: #ffffff;
+}
+
+.donations-input-num__wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.donations-input-num__wrapper::after {
+    content: '₽';
+    position: absolute;
+    opacity: 0;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 600;
+    right: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.donations-input-num__wrapper.is-filled::after {
+    opacity: 1;
+}
+
+.donations-radio__hint {
+    background-color: #FFFFFF;
+    padding: 8px;
+    font-size: 18px;
+    position: absolute;
+    bottom: calc(100% + 20px);
+    width: max-content;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .3s ease;
+    left: 0;
+    max-width: 500px;
+}
+
+.donations-radio__hint_reverse {
+    right: 0;
+    left: auto;
+}
+
+.donations-radio__input:checked~.donations-radio__hint {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.donations-radio__hint::after {
+    content: '';
+    position: absolute;
+    bottom: -20px;
+    left: 0;
+    width: 20px;
+    height: 20px;
+    background-color: #FFFFFF;
+    clip-path: polygon(0 100%, 0 0, 100% 0);
+}
+
+.donations-radio__hint_reverse::after {
+    left: auto;
+    right: 0;
+    transform: scale(-1, 1);
+}
+
+.donations-input-num.is-filled+.donations-radio__hint {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.donations-form__radio-hint_mobile {
+    margin-top: 12px;
+    position: relative;
+    padding: 8px;
+    background-color: #FFFFFF;
+    font-size: 16px;
+}
+
+.radio-hint_mobile__text {
+    display: none;
+}
+
+.radio-hint_mobile__text.is-active {
+    display: block;
+}
+
+.donations-form__radio-hint_mobile {
+    display: none;
+}
+
+.donations__form__subscribe-btns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.donations__form__botttom {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.donations__form__sumbit {
+    font-family: 'TT Firs Neue';
+    font-weight: 600;
+    cursor: pointer;
+    color: #ffffff;
+    font-size: 24px;
+    background: #E51D3E;
+    height: 56px;
+    border: none;
+    transition: background-color .3s ease;
+}
+
+.donations__form__sumbit:hover {
+    background: #B90B35;
+
+}
+
+.donations__politick {
+    font-size: 18px;
+}
+
+.donations__politick a {
+    font-weight: 600;
+    color: inherit;
+    text-decoration: underline;
+    transition: color .3s ease;
+}
+
+.donations__politick br {
+    display: none;
+}
+
+.donations__politick a:hover {
+    color: #F3A45B;
+}
+
+@media (max-width: 1350px) {
+    .donations-container {
+        gap: 24px;
+        justify-content: space-between;
+    }
+
+    .donations-radio__hint {
+        max-width: 470px;
+    }
+}
+
+@media (max-width: 1275px) {
+    .donations-container {
+        gap: 84px;
+    }
+
+    .donations__form__top {
+        padding: 0;
+    }
+
+    .donations-radio__hint {
+        display: none;
+    }
+
+    .donations-form__radio-btns {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 12px;
+    }
+
+    .donations-input-num {
+        max-width: none;
+        width: 100%;
+        text-align: center;
+        font-size: 14px;
+        height: 40px;
+        padding: 0;
+
+
+    }
+
+    .donations-input-num__wrapper::after {
+        font-size: 14px;
+    }
+
+    .donations-input-num__wrapper.is-filled .donations-input-num {
+        text-align: start;
+        padding-left: 16px;
+    }
+
+    .donations-form__radio-hint_mobile {
+        display: block;
+    }
+
+    .donations__form {
+        gap: 20px;
+    }
+
+    .donations-radio__count {
+        font-size: 16px;
+        height: 40px;
+    }
+
+    .donations__form__sumbit {
+        height: 47px;
+        font-size: 16px;
+    }
+
+    .donations__politick {
+        font-size: 14px;
+    }
+
+    .donations__politick br {
+        display: block;
+    }
+
+    .donations__info {
+        flex-shrink: 0;
+    }
+}
+
+@media (max-width: 1000px) {
+    .donations-container {
+        gap: 20px;
+    }
+    .donations__title {
+        font-size: 20px;
+    }
+    .donations__info {
+        max-width: 332px;
+        gap: 24px;
+    }
+    .donations__text {
+        font-size: 16px;
+    }
+}
+@media (max-width: 740px) {
+    .donations-container {
+        flex-direction: column;
+    }
+    .section-donations {
+        padding: 24px 21px;
+    }
+    .donations-container {
+        gap: 24px;
+    }
+    .donations__info {
+        max-width: none;
+    }
+    .donations__info br {
+        display: none;
+    }
+}
+@media (max-width: 350px) {
+    .donations-form__radio-btns {
+        grid-template-columns: 1fr 1fr;
+    }
+    .donations__form__subscribe-btns {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+}

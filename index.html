@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <main class="test-main">
+        <section class="section-donations">
+            <div class="donations-container">
+                <div class="donations__info">
+                    <h2 class="donations__title">
+                        Подпишитесь на регулярные
+                        пожертвования
+                    </h2>
+                    <p class="donations__text">
+                        Оформите подписку один раз, и вы будете ежемесячно вносить вклад в снижение детской смертности
+                        от заболеваний печени. Раз в месяц <br>мы будем присылать вам отчёт об оказанной помощи. Вы
+                        всегда
+                        можете управлять подпиской.
+                    </p>
+                    <p class="donations__text">
+                        Присоединяйтесь к команде друзей, которые регулярно помогают детям с тяжёлыми заболеваниями
+                        печени.
+                    </p>
+                </div>
+                <form class="donations__form">
+                    <div class="donations__form__top">
+                        <div class="donations-form__radio-btns">
+                            <div class="donations-radio">
+                                <input type="radio" class="donations-radio__input" name="donat" id="sum1" value="354" checked>
+                                <label for="sum1" class="donations-radio__count">354 ₽</label>
+                                <div class="donations-radio__hint">
+                                    Стоимость лекарства, которое <br>поможет ребёнку усваивать еду.
+                                </div>
+                            </div>
+                            <div class="donations-radio">
+                                <input type="radio" class="donations-radio__input" name="donat" id="sum2" value="869">
+                                <label for="sum2" class="donations-radio__count">869 ₽</label>
+                                <div class="donations-radio__hint">
+                                    <p>
+                                        тут в 2 сторки будет длинное сообщение
+                                    </p>
+                                    <p>
+                                        тут в 2 сторки будет длинное сообщение
+                                    </p>
+                                    <p>
+                                        тут в 2 сторки будет длинное сообщение
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="donations-radio">
+                                <input type="radio" class="donations-radio__input" name="donat" id="sum3" value="1391">
+                                <label for="sum3" class="donations-radio__count">1391 ₽</label>
+                                <div class="donations-radio__hint">
+                                    <p>
+                                        тут в 2 сторки будет длинное сообщение тут в 2 сторки будет длинное сообщение
+                                    </p>
+                                    <p>
+                                        тут в 2 сторки будет длинное сообщение
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="donations-radio">
+                                <input type="radio" class="donations-radio__input" name="donat" id="sum4" value="3544">
+                                <label for="sum4" class="donations-radio__count">3544 ₽</label>
+                                <div class="donations-radio__hint donations-radio__hint_reverse">
+                                    <p>
+                                        в Москву на жизненно важное обследование. 
+                                    </p>
+                                    <p>
+                                        Стоимость билета для подопечного из Екатеринбурга
+                                    </p>
+                                    <p>
+                                        в Москву на жизненно важное обследование. 
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="donations-radio">
+                                <input type="radio" class="donations-radio__input" name="donat" id="sum5" value="5615">
+                                <label for="sum5" class="donations-radio__count">5615 ₽</label>
+                                <div class="donations-radio__hint donations-radio__hint_reverse">
+
+                                    <p>
+                                        Стоимость билета для подопечного из Екатеринбурга
+                                    </p>
+                                    <p>
+                                        в Москву на жизненно важное обследование. 
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="donations-input-num__wrapper ">
+                                <input type="number" class="donations-input-num" name="donat-sum" placeholder="Своя сумма">
+                                <div class="donations-radio__hint donations-radio__hint_reverse">
+
+                                    <p>
+                                        Тоже какое нибудь пожелание
+                                    </p>
+                                    <p>
+                                        вторая строка
+                                    </p>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="donations-form__radio-hint_mobile">
+                            <p data-sum="sum1" class="radio-hint_mobile__text is-active">
+                                <b>354₽</b> — Стоимость лекарства, которое  поможет ребёнку усваивать еду.
+                            </p>
+                            <p data-sum="sum2" class="radio-hint_mobile__text">
+                                <b>869₽</b> — Стоимость лекарства, которое  поможет ребёнку усваивать еду.
+                            </p>
+                            <p data-sum="sum3" class="radio-hint_mobile__text">
+                                <b>1391₽</b> — Стоимость лекарства, которое  поможет ребёнку усваивать еду.
+                            </p>
+                            <p data-sum="sum4" class="radio-hint_mobile__text">
+                                <b>3544₽</b> — Стоимость лекарства, которое  поможет ребёнку усваивать еду.
+                            </p>
+                            <p data-sum="sum5" class="radio-hint_mobile__text">
+                                <b>5615₽</b> — Стоимость билета для подопечного из Екатеринбурга в Москву на жизненно важное обследование.
+                            </p>
+                            <p data-sum="input" class="radio-hint_mobile__text">
+                                <b>Своя сумма</b> — Стоимость билета для подопечного из Екатеринбурга в Москву на жизненно важное обследование.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="donations__form__botttom">
+                        <div class="donations__form__subscribe-btns">
+                            <div class="donations-radio">
+                                <input type="radio" class="donations-radio__input" name="donat-term" id="monthly" value="monthly" checked>
+                                <label for="monthly" class="donations-radio__count">Ежемесячно</label>
+                            </div>
+                            <div class="donations-radio">
+                                <input type="radio" class="donations-radio__input" name="donat-term" id="once" value="once">
+                                <label for="once" class="donations-radio__count">Единовременно</label>
+                            </div>
+                        </div>
+                        <button class="donations__form__sumbit">Поддержать</button>
+                        <p class="donations__politick">
+                            Нажав на кнопку «Поддержать», <br> вы соглашаетесь с <a href="#"> условиями оферты</a>
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <script src="./script.js"></script>
+</body>
+
+</html>
