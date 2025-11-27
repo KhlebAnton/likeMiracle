@@ -201,7 +201,24 @@
     left: 0;
     max-width: 500px;
 }
-
+.donations-radio__hint_1 {
+    max-width: 650px;
+}
+.donations-radio__hint_2 {
+    max-width: 560px;
+}
+.donations-radio__hint_3 {
+    max-width: 470px;
+}
+.donations-radio__hint_4 {
+    max-width: 407px;
+}
+.donations-radio__hint_5 {
+    max-width: 500px;
+}
+.donations-radio__hint_6 {
+    max-width: 670px;
+}
 .donations-radio__hint_reverse {
     right: 0;
     left: auto;
@@ -241,9 +258,23 @@
     background-color: #FFFFFF;
     font-size: 16px;
 }
-
+.donations-form__radio-hint_mobile:after {
+    content: '';
+    position: absolute;
+    
+    right:  -1px;
+    bottom: -1px;
+    width: 41px;
+    height: 41px;
+    background-color: #FFEEC1;
+    clip-path: polygon(0 100%, 100% 0, 100% 100%);
+    z-index: 0;
+}
 .radio-hint_mobile__text {
     display: none;
+    position: relative;
+    z-index: 1;
+    padding-right: 40px;
 }
 
 .radio-hint_mobile__text.is-active {
@@ -307,9 +338,7 @@
         justify-content: space-between;
     }
 
-    .donations-radio__hint {
-        max-width: 470px;
-    }
+    
 }
 
 @media (max-width: 1275px) {
